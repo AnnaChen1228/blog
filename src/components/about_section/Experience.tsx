@@ -38,9 +38,11 @@ export default function Experience(props: ExperienceProps) {
               <p className="text-text/50 dark:text-dk-text/50 text-xs mt-1">
                 {exp.date} · {exp.location}
               </p>
-              <p className="mt-3 text-sm leading-relaxed text-text/70 dark:text-dk-text/70 whitespace-pre-wrap">
-                {exp.description}
-              </p>
+              {exp.description && (
+                <p className="mt-3 text-sm leading-relaxed text-text/70 dark:text-dk-text/70 whitespace-pre-wrap">
+                  {exp.description}
+                </p>
+              )}
             </div>
           </div>
         ))}

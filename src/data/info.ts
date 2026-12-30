@@ -5,7 +5,7 @@ export const info = {
   name: "Anna Chen",
   full_name: "Kuan-Jung (Anna) Chen",
   brief_description:
-    "M.S. in CS @ NCU specializing in GenAI Agents, RAG, and full-stack development — bridging research (CIKM / TAAI) and engineering.",
+    "Engineer @ TSMC BSID · M.S. in CS @ NCU specializing in GenAI Agents, RAG, and full-stack development — bridging research (CIKM / TAAI) and engineering.",
   role: "GenAI / NLP Researcher · Full-Stack Developer",
   picture: `${base}picture.jpg`,
   picture_alt: "Anna Chen",
@@ -27,16 +27,20 @@ export const info = {
   ],
 
   about: {
-    description: `I'm a CS master's student at National Central University focused on Generative AI — building LLM agents, RAG pipelines, and the full-stack systems around them. My work bridges academic research (CIKM, TAAI) and real engineering, from deploying smart education platforms to optimizing retrieval systems. I love turning messy, complex problems into clear, useful tools.`,
+    description: `I'm an engineer at TSMC (BSID) with an M.S. in CS from National Central University, focused on Generative AI — building LLM agents, RAG pipelines, and the full-stack systems around them. My work bridges academic research (CIKM, TAAI) and real engineering, from deploying smart education platforms to optimizing retrieval systems. I love turning messy, complex problems into clear, useful tools.`,
 
     education: [
       {
         title: "M.S. in Computer Science & Information Engineering",
-        date: "2024 - Present",
+        date: "2024 - 2026.07",
         location: "National Central University",
         gpa: "4.1/4.3",
         research: "Generative AI, RAG, and NLP",
         thesis: [
+          {
+            name: "從抽象到具體：科學與計算建模框架設計與學習歷程之分析 (From Abstract to Concrete: Design of a Scientific and Computational Modeling Framework and Analysis of Learning Processes)",
+            conference: "Master's Thesis",
+          },
           {
             name: "A Dialogue Knowledge Tracing System for Learning Analytics",
             conference: "CIKM 2025 (ProActLLM)",
@@ -63,8 +67,15 @@ export const info = {
 
     experience: [
       {
+        title: "Engineer — BSID",
+        date: "2026.09 - Present",
+        company: "Taiwan Semiconductor Manufacturing Company (TSMC)",
+        location: "Taiwan",
+        description: "",
+      },
+      {
         title: "Research Assistant",
-        date: "2025.02 - Present",
+        date: "2025.02 - 2026.07",
         company: "NCU WIDM Lab",
         location: "Taiwan",
         description:
